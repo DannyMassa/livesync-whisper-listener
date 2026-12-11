@@ -22,6 +22,6 @@
     "README.md"
   ],
   "dependencies": {
-    "@vrtmrz/livesync-commonlib": "0.1.31"
+    "@vrtmrz/livesync-commonlib": "0.9.1"
   }
 }
